@@ -52,11 +52,12 @@ public class DashboardFrame extends javax.swing.JFrame {
         jLabel1.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         jLabel1.setText("BHRentTrack Dashboard");
 
-        panel1.setBackground(new java.awt.Color(255, 255, 255));
+        panel1.setBackground(new java.awt.Color(28, 39, 147));
         panel1.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0)));
         panel1.setForeground(new java.awt.Color(255, 255, 255));
 
         jLabel2.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        jLabel2.setForeground(new java.awt.Color(255, 255, 255));
         jLabel2.setText("Total Tenants");
 
         javax.swing.GroupLayout panel1Layout = new javax.swing.GroupLayout(panel1);
@@ -76,10 +77,11 @@ public class DashboardFrame extends javax.swing.JFrame {
                 .addContainerGap(107, Short.MAX_VALUE))
         );
 
-        panel2.setBackground(new java.awt.Color(255, 255, 255));
+        panel2.setBackground(new java.awt.Color(28, 39, 147));
         panel2.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0)));
 
         jLabel4.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        jLabel4.setForeground(new java.awt.Color(255, 255, 255));
         jLabel4.setText("Available Rooms");
 
         javax.swing.GroupLayout panel2Layout = new javax.swing.GroupLayout(panel2);
@@ -99,10 +101,11 @@ public class DashboardFrame extends javax.swing.JFrame {
                 .addContainerGap(108, Short.MAX_VALUE))
         );
 
-        panel3.setBackground(new java.awt.Color(255, 255, 255));
+        panel3.setBackground(new java.awt.Color(28, 39, 147));
         panel3.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0)));
 
         jLabel3.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        jLabel3.setForeground(new java.awt.Color(255, 255, 255));
         jLabel3.setText("Occupied Rooms");
 
         javax.swing.GroupLayout panel3Layout = new javax.swing.GroupLayout(panel3);
@@ -122,10 +125,11 @@ public class DashboardFrame extends javax.swing.JFrame {
                 .addContainerGap(108, Short.MAX_VALUE))
         );
 
-        panel4.setBackground(new java.awt.Color(255, 255, 255));
+        panel4.setBackground(new java.awt.Color(28, 39, 147));
         panel4.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(0, 0, 0)));
 
         jLabel5.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        jLabel5.setForeground(new java.awt.Color(255, 255, 255));
         jLabel5.setText("Monthly Revenue");
 
         javax.swing.GroupLayout panel4Layout = new javax.swing.GroupLayout(panel4);
@@ -142,24 +146,24 @@ public class DashboardFrame extends javax.swing.JFrame {
             .addGroup(panel4Layout.createSequentialGroup()
                 .addGap(30, 30, 30)
                 .addComponent(jLabel5)
-                .addContainerGap(112, Short.MAX_VALUE))
+                .addContainerGap(100, Short.MAX_VALUE))
         );
 
-        btnManageTenant.setBackground(new java.awt.Color(0, 0, 102));
+        btnManageTenant.setBackground(new java.awt.Color(0, 153, 204));
         btnManageTenant.setFont(new java.awt.Font("SimSun-ExtG", 1, 12)); // NOI18N
         btnManageTenant.setForeground(new java.awt.Color(255, 255, 255));
         btnManageTenant.setText("Manage Tenant");
         btnManageTenant.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
         btnManageTenant.addActionListener(this::btnManageTenantActionPerformed);
 
-        btnManageRooms.setBackground(new java.awt.Color(154, 191, 215));
+        btnManageRooms.setBackground(new java.awt.Color(0, 153, 204));
         btnManageRooms.setFont(new java.awt.Font("SimSun-ExtG", 1, 12)); // NOI18N
         btnManageRooms.setForeground(new java.awt.Color(255, 255, 255));
         btnManageRooms.setText("Manage Rooms");
         btnManageRooms.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
         btnManageRooms.addActionListener(this::btnManageRoomsActionPerformed);
 
-        btnManagePayments.setBackground(new java.awt.Color(94, 130, 203));
+        btnManagePayments.setBackground(new java.awt.Color(0, 153, 204));
         btnManagePayments.setFont(new java.awt.Font("Sitka Text", 1, 12)); // NOI18N
         btnManagePayments.setForeground(new java.awt.Color(255, 255, 255));
         btnManagePayments.setText("Manage Payments");
