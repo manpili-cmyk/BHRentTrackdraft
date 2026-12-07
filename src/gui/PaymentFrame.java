@@ -4,6 +4,8 @@
  */
 package gui;
 
+import javax.swing.JOptionPane;
+
 /**
  *
  * @author user
@@ -28,21 +30,432 @@ public class PaymentFrame extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
+        lblTitle = new javax.swing.JLabel();
+        lblTenantID = new javax.swing.JLabel();
+        lblTenantName = new javax.swing.JLabel();
+        lblRoomID = new javax.swing.JLabel();
+        lblMonthlyRent = new javax.swing.JLabel();
+        lblAmountPaid = new javax.swing.JLabel();
+        lblPaymentDate = new javax.swing.JLabel();
+        lblBalance = new javax.swing.JLabel();
+        lblPaymentStatus = new javax.swing.JLabel();
+        txtTenantID = new javax.swing.JTextField();
+        txtTenantName = new javax.swing.JTextField();
+        txtRoomID = new javax.swing.JTextField();
+        txtMonthlyRent = new javax.swing.JTextField();
+        txtAmountPaid = new javax.swing.JTextField();
+        txtBalance = new javax.swing.JTextField();
+        cboPaymentStatus = new javax.swing.JComboBox<>();
+        txtPaymentDate = new javax.swing.JFormattedTextField();
+        btnAdd = new javax.swing.JButton();
+        btnUpdate = new javax.swing.JButton();
+        btnDelete = new javax.swing.JButton();
+        btnSearch = new javax.swing.JButton();
+        btnClear = new javax.swing.JButton();
+        btnBack = new javax.swing.JButton();
+
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+
+        lblTitle.setFont(new java.awt.Font("Segoe UI", 1, 36)); // NOI18N
+        lblTitle.setText("PAYMENT MANAGEMENT");
+
+        lblTenantID.setText("Tenant ID:");
+
+        lblTenantName.setText("Tenant Name:");
+
+        lblRoomID.setText("Room ID:");
+
+        lblMonthlyRent.setText("Monthly Rent:");
+
+        lblAmountPaid.setText("Amount Paid:");
+
+        lblPaymentDate.setText("Payment Date:");
+
+        lblBalance.setText("Balance:");
+
+        lblPaymentStatus.setText("Payment Status:");
+
+        txtTenantID.addActionListener(this::txtTenantIDActionPerformed);
+
+        txtTenantName.addActionListener(this::txtTenantNameActionPerformed);
+
+        txtRoomID.addActionListener(this::txtRoomIDActionPerformed);
+
+        txtMonthlyRent.addActionListener(this::txtMonthlyRentActionPerformed);
+
+        txtAmountPaid.addActionListener(this::txtAmountPaidActionPerformed);
+
+        txtBalance.addActionListener(this::txtBalanceActionPerformed);
+
+        cboPaymentStatus.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Paid", "Partial", "Unpaid" }));
+        cboPaymentStatus.addActionListener(this::cboPaymentStatusActionPerformed);
+
+        txtPaymentDate.setFormatterFactory(new javax.swing.text.DefaultFormatterFactory(new javax.swing.text.DateFormatter(new java.text.SimpleDateFormat("yyyy/MM/dd"))));
+        txtPaymentDate.addActionListener(this::txtPaymentDateActionPerformed);
+
+        btnAdd.setBackground(new java.awt.Color(51, 153, 0));
+        btnAdd.setForeground(new java.awt.Color(255, 255, 255));
+        btnAdd.setText("Add");
+        btnAdd.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        btnAdd.addActionListener(this::btnAddActionPerformed);
+
+        btnUpdate.setBackground(new java.awt.Color(51, 153, 0));
+        btnUpdate.setForeground(new java.awt.Color(255, 255, 255));
+        btnUpdate.setText("Update");
+        btnUpdate.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        btnUpdate.addActionListener(this::btnUpdateActionPerformed);
+
+        btnDelete.setBackground(new java.awt.Color(0, 102, 51));
+        btnDelete.setForeground(new java.awt.Color(255, 255, 255));
+        btnDelete.setText("Delete");
+        btnDelete.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        btnDelete.addActionListener(this::btnDeleteActionPerformed);
+
+        btnSearch.setBackground(new java.awt.Color(51, 153, 0));
+        btnSearch.setForeground(new java.awt.Color(255, 255, 255));
+        btnSearch.setText("Search");
+        btnSearch.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        btnSearch.addActionListener(this::btnSearchActionPerformed);
+
+        btnClear.setBackground(new java.awt.Color(0, 102, 51));
+        btnClear.setForeground(new java.awt.Color(255, 255, 255));
+        btnClear.setText("Clear");
+        btnClear.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        btnClear.addActionListener(this::btnClearActionPerformed);
+
+        btnBack.setBackground(new java.awt.Color(0, 102, 51));
+        btnBack.setForeground(new java.awt.Color(255, 255, 255));
+        btnBack.setText("Back");
+        btnBack.setBorder(new javax.swing.border.SoftBevelBorder(javax.swing.border.BevelBorder.RAISED));
+        btnBack.addActionListener(this::btnBackActionPerformed);
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 400, Short.MAX_VALUE)
+            .addGroup(layout.createSequentialGroup()
+                .addContainerGap(131, Short.MAX_VALUE)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
+                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                                .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
+                                    .addComponent(lblBalance)
+                                    .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                                    .addComponent(txtBalance, javax.swing.GroupLayout.PREFERRED_SIZE, 126, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                .addGroup(layout.createSequentialGroup()
+                                    .addComponent(lblPaymentStatus)
+                                    .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                                    .addComponent(cboPaymentStatus, javax.swing.GroupLayout.PREFERRED_SIZE, 126, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
+                                    .addComponent(lblAmountPaid)
+                                    .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                                    .addComponent(txtAmountPaid, javax.swing.GroupLayout.PREFERRED_SIZE, 126, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
+                                    .addComponent(lblMonthlyRent)
+                                    .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                                    .addComponent(txtMonthlyRent, javax.swing.GroupLayout.PREFERRED_SIZE, 126, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
+                                    .addComponent(lblRoomID)
+                                    .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                                    .addComponent(txtRoomID, javax.swing.GroupLayout.PREFERRED_SIZE, 126, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
+                                    .addComponent(lblTenantName)
+                                    .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                                    .addComponent(txtTenantName, javax.swing.GroupLayout.PREFERRED_SIZE, 126, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                .addGroup(layout.createSequentialGroup()
+                                    .addComponent(lblTenantID)
+                                    .addGap(72, 72, 72)
+                                    .addComponent(txtTenantID, javax.swing.GroupLayout.PREFERRED_SIZE, 126, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                            .addGroup(layout.createSequentialGroup()
+                                .addComponent(lblPaymentDate)
+                                .addGap(49, 49, 49)
+                                .addComponent(txtPaymentDate, javax.swing.GroupLayout.PREFERRED_SIZE, 126, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                        .addGap(343, 343, 343))
+                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
+                        .addComponent(lblTitle)
+                        .addGap(271, 271, 271))
+                    .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
+                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                            .addComponent(btnSearch, javax.swing.GroupLayout.PREFERRED_SIZE, 200, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(btnAdd, javax.swing.GroupLayout.PREFERRED_SIZE, 200, javax.swing.GroupLayout.PREFERRED_SIZE))
+                        .addGap(87, 87, 87)
+                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(btnUpdate, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.PREFERRED_SIZE, 200, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(btnDelete, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.PREFERRED_SIZE, 200, javax.swing.GroupLayout.PREFERRED_SIZE))
+                        .addGap(83, 83, 83)
+                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(btnClear, javax.swing.GroupLayout.PREFERRED_SIZE, 200, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(btnBack, javax.swing.GroupLayout.PREFERRED_SIZE, 200, javax.swing.GroupLayout.PREFERRED_SIZE))
+                        .addGap(115, 115, 115))))
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 300, Short.MAX_VALUE)
+            .addGroup(layout.createSequentialGroup()
+                .addGap(32, 32, 32)
+                .addComponent(lblTitle)
+                .addGap(51, 51, 51)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(lblTenantID)
+                    .addComponent(txtTenantID, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(lblTenantName)
+                    .addComponent(txtTenantName, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(lblRoomID)
+                    .addComponent(txtRoomID, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(lblMonthlyRent)
+                    .addComponent(txtMonthlyRent, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(lblAmountPaid)
+                    .addComponent(txtAmountPaid, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(lblPaymentDate)
+                    .addComponent(txtPaymentDate, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(lblPaymentStatus)
+                    .addComponent(cboPaymentStatus, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(lblBalance)
+                    .addComponent(txtBalance, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(43, 43, 43)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(btnClear, javax.swing.GroupLayout.PREFERRED_SIZE, 40, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnUpdate, javax.swing.GroupLayout.PREFERRED_SIZE, 40, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnAdd, javax.swing.GroupLayout.PREFERRED_SIZE, 40, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(33, 33, 33)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
+                    .addComponent(btnDelete, javax.swing.GroupLayout.PREFERRED_SIZE, 40, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnSearch, javax.swing.GroupLayout.PREFERRED_SIZE, 40, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnBack, javax.swing.GroupLayout.PREFERRED_SIZE, 40, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addContainerGap(105, Short.MAX_VALUE))
         );
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
+
+    private void txtTenantIDActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtTenantIDActionPerformed
+        // TODO add your handling code here:
+            if (txtTenantID.getText().trim().isEmpty()) {
+
+        javax.swing.JOptionPane.showMessageDialog(
+                this,
+                "Tenant ID is required.");
+    }
+    }//GEN-LAST:event_txtTenantIDActionPerformed
+
+    private void txtTenantNameActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtTenantNameActionPerformed
+        // TODO add your handling code here:
+            if (txtTenantName.getText().trim().isEmpty()) {
+
+        javax.swing.JOptionPane.showMessageDialog(
+                this,
+                "Tenant Name is required.");
+    }
+    }//GEN-LAST:event_txtTenantNameActionPerformed
+
+    private void txtRoomIDActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtRoomIDActionPerformed
+        // TODO add your handling code here:
+            if (txtRoomID.getText().trim().isEmpty()) {
+
+        javax.swing.JOptionPane.showMessageDialog(
+                this,
+                "Room ID is required.");
+    }
+    }//GEN-LAST:event_txtRoomIDActionPerformed
+
+    private void txtMonthlyRentActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtMonthlyRentActionPerformed
+        // TODO add your handling code here:
+            try {
+
+        double rent =
+                Double.parseDouble(
+                        txtMonthlyRent.getText());
+
+        if (rent <= 0) {
+
+            javax.swing.JOptionPane.showMessageDialog(
+                    this,
+                    "Monthly Rent must be greater than zero.");
+
+            txtMonthlyRent.setText("");
+        }
+
+    } catch (NumberFormatException e) {
+
+        javax.swing.JOptionPane.showMessageDialog(
+                this,
+                "Monthly Rent must be numeric.");
+
+        txtMonthlyRent.setText("");
+    }
+    }//GEN-LAST:event_txtMonthlyRentActionPerformed
+
+    private void txtAmountPaidActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtAmountPaidActionPerformed
+        // TODO add your handling code here:
+    try {
+
+        double rent =
+                Double.parseDouble(
+                        txtMonthlyRent.getText());
+
+        double paid =
+                Double.parseDouble(
+                        txtAmountPaid.getText());
+
+        double balance = rent - paid;
+
+        txtBalance.setText(
+                String.valueOf(balance));
+
+        if (balance <= 0) {
+
+            cboPaymentStatus.setSelectedItem("Paid");
+
+        } else {
+
+            cboPaymentStatus.setSelectedItem("Partial");
+        }
+
+    } catch (NumberFormatException e) {
+
+        JOptionPane.showMessageDialog(
+                this,
+                "Amount Paid must be numeric.");
+    }
+    }//GEN-LAST:event_txtAmountPaidActionPerformed
+
+    private void txtBalanceActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtBalanceActionPerformed
+        // TODO add your handling code here:
+           txtBalance.setEditable(false);
+    }//GEN-LAST:event_txtBalanceActionPerformed
+
+    private void txtPaymentDateActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtPaymentDateActionPerformed
+        // TODO add your handling code here:
+            if (txtPaymentDate.getText().trim().isEmpty()) {
+
+        javax.swing.JOptionPane.showMessageDialog(
+                this,
+                "Payment Date is required.");
+    }
+    }//GEN-LAST:event_txtPaymentDateActionPerformed
+
+    private void cboPaymentStatusActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_cboPaymentStatusActionPerformed
+        // TODO add your handling code here:
+    String status =
+            cboPaymentStatus.getSelectedItem().toString();
+
+    JOptionPane.showMessageDialog(
+            this,
+            "Payment Status: " + status);
+    }//GEN-LAST:event_cboPaymentStatusActionPerformed
+
+    private void btnAddActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnAddActionPerformed
+        // TODO add your handling code here:
+    try {
+
+        if (txtTenantID.getText().trim().isEmpty()) {
+            throw new Exception("Tenant ID is required.");
+        }
+
+        if (txtTenantName.getText().trim().isEmpty()) {
+            throw new Exception("Tenant Name is required.");
+        }
+
+        if (txtRoomID.getText().trim().isEmpty()) {
+            throw new Exception("Room ID is required.");
+        }
+
+        if (txtAmountPaid.getText().trim().isEmpty()) {
+            throw new Exception("Amount Paid is required.");
+        }
+
+        JOptionPane.showMessageDialog(
+                this,
+                "Payment Recorded Successfully");
+
+    } catch (Exception e) {
+
+        JOptionPane.showMessageDialog(
+                this,
+                e.getMessage());
+    }
+    }//GEN-LAST:event_btnAddActionPerformed
+
+    private void btnUpdateActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnUpdateActionPerformed
+        // TODO add your handling code here:
+   JOptionPane.showMessageDialog(
+            this,
+            "Payment Updated Successfully");
+    }//GEN-LAST:event_btnUpdateActionPerformed
+
+    private void btnDeleteActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnDeleteActionPerformed
+        // TODO add your handling code here:
+    int confirm =
+            JOptionPane.showConfirmDialog(
+                    this,
+                    "Delete this payment record?",
+                    "Confirm",
+                    JOptionPane.YES_NO_OPTION);
+
+    if (confirm == JOptionPane.YES_OPTION) {
+
+        JOptionPane.showMessageDialog(
+                this,
+                "Payment Deleted");
+    }
+    }//GEN-LAST:event_btnDeleteActionPerformed
+
+    private void btnSearchActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnSearchActionPerformed
+        // TODO add your handling code here:
+    String tenantID =
+            txtTenantID.getText().trim();
+
+    if (tenantID.isEmpty()) {
+
+        JOptionPane.showMessageDialog(
+                this,
+                "Enter a Tenant ID to search.");
+
+        return;
+    }
+
+    JOptionPane.showMessageDialog(
+            this,
+            "Searching Payment Record for Tenant ID: "
+            + tenantID);
+    }//GEN-LAST:event_btnSearchActionPerformed
+
+    private void btnClearActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnClearActionPerformed
+        // TODO add your handling code here:
+    txtTenantID.setText("");
+    txtTenantName.setText("");
+    txtRoomID.setText("");
+    txtMonthlyRent.setText("");
+    txtAmountPaid.setText("");
+    txtBalance.setText("");
+    txtPaymentDate.setText("");
+
+    cboPaymentStatus.setSelectedIndex(0);
+    }//GEN-LAST:event_btnClearActionPerformed
+
+    private void btnBackActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnBackActionPerformed
+        // TODO add your handling code here:
+    DashboardFrame dashboard =
+            new DashboardFrame();
+
+    dashboard.setVisible(true);
+
+    this.dispose();
+    }//GEN-LAST:event_btnBackActionPerformed
 
     /**
      * @param args the command line arguments
@@ -70,5 +483,28 @@ public class PaymentFrame extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JButton btnAdd;
+    private javax.swing.JButton btnBack;
+    private javax.swing.JButton btnClear;
+    private javax.swing.JButton btnDelete;
+    private javax.swing.JButton btnSearch;
+    private javax.swing.JButton btnUpdate;
+    private javax.swing.JComboBox<String> cboPaymentStatus;
+    private javax.swing.JLabel lblAmountPaid;
+    private javax.swing.JLabel lblBalance;
+    private javax.swing.JLabel lblMonthlyRent;
+    private javax.swing.JLabel lblPaymentDate;
+    private javax.swing.JLabel lblPaymentStatus;
+    private javax.swing.JLabel lblRoomID;
+    private javax.swing.JLabel lblTenantID;
+    private javax.swing.JLabel lblTenantName;
+    private javax.swing.JLabel lblTitle;
+    private javax.swing.JTextField txtAmountPaid;
+    private javax.swing.JTextField txtBalance;
+    private javax.swing.JTextField txtMonthlyRent;
+    private javax.swing.JFormattedTextField txtPaymentDate;
+    private javax.swing.JTextField txtRoomID;
+    private javax.swing.JTextField txtTenantID;
+    private javax.swing.JTextField txtTenantName;
     // End of variables declaration//GEN-END:variables
 }
