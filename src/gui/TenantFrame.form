@@ -25,8 +25,8 @@
   <Layout>
     <DimensionLayout dim="0">
       <Group type="103" groupAlignment="0" attributes="0">
-          <Group type="102" attributes="0">
-              <EmptySpace pref="115" max="32767" attributes="0"/>
+          <Group type="102" alignment="1" attributes="0">
+              <EmptySpace pref="127" max="32767" attributes="0"/>
               <Group type="103" groupAlignment="0" attributes="0">
                   <Group type="102" alignment="1" attributes="0">
                       <Group type="103" groupAlignment="0" attributes="0">
@@ -42,21 +42,21 @@
                               </Group>
                               <EmptySpace min="-2" pref="64" max="-2" attributes="0"/>
                               <Group type="103" groupAlignment="0" attributes="0">
-                                  <Component id="txtTenantID" alignment="0" min="-2" pref="200" max="-2" attributes="0"/>
+                                  <Component id="txtTenantID" alignment="0" min="-2" pref="130" max="-2" attributes="0"/>
                                   <Group type="103" alignment="0" groupAlignment="1" max="-2" attributes="0">
                                       <Component id="txtExtra" alignment="0" max="32767" attributes="0"/>
                                       <Component id="txtRoomId" alignment="0" max="32767" attributes="0"/>
                                       <Component id="txtRent" alignment="0" max="32767" attributes="0"/>
                                       <Component id="cboTenantType" alignment="0" max="32767" attributes="0"/>
                                       <Component id="txtContact" alignment="0" max="32767" attributes="0"/>
-                                      <Component id="txtName" alignment="0" min="-2" pref="200" max="-2" attributes="0"/>
+                                      <Component id="txtName" alignment="0" min="-2" pref="130" max="-2" attributes="0"/>
                                   </Group>
                               </Group>
                               <EmptySpace min="-2" pref="32" max="-2" attributes="0"/>
                           </Group>
                           <Component id="lblTitle" alignment="1" min="-2" max="-2" attributes="0"/>
                       </Group>
-                      <EmptySpace min="-2" pref="314" max="-2" attributes="0"/>
+                      <EmptySpace min="-2" pref="183" max="-2" attributes="0"/>
                   </Group>
                   <Group type="102" alignment="1" attributes="0">
                       <Group type="103" groupAlignment="1" attributes="0">
@@ -73,18 +73,18 @@
                           <Component id="btnClear" min="-2" pref="200" max="-2" attributes="0"/>
                           <Component id="btnBack" min="-2" pref="200" max="-2" attributes="0"/>
                       </Group>
-                      <EmptySpace min="-2" pref="131" max="-2" attributes="0"/>
                   </Group>
               </Group>
+              <EmptySpace min="-2" pref="119" max="-2" attributes="0"/>
           </Group>
       </Group>
     </DimensionLayout>
     <DimensionLayout dim="1">
       <Group type="103" groupAlignment="0" attributes="0">
-          <Group type="102" alignment="0" attributes="0">
-              <EmptySpace min="-2" max="-2" attributes="0"/>
+          <Group type="102" alignment="1" attributes="0">
+              <EmptySpace min="-2" pref="39" max="-2" attributes="0"/>
               <Component id="lblTitle" min="-2" max="-2" attributes="0"/>
-              <EmptySpace type="separate" max="-2" attributes="0"/>
+              <EmptySpace pref="71" max="32767" attributes="0"/>
               <Group type="103" groupAlignment="3" attributes="0">
                   <Component id="txtTenantID" alignment="3" min="-2" pref="20" max="-2" attributes="0"/>
                   <Component id="lblTenantID" alignment="3" min="-2" pref="20" max="-2" attributes="0"/>
@@ -131,7 +131,7 @@
                   <Component id="btnSearch" alignment="3" min="-2" pref="40" max="-2" attributes="0"/>
                   <Component id="btnBack" alignment="3" min="-2" pref="40" max="-2" attributes="0"/>
               </Group>
-              <EmptySpace pref="174" max="32767" attributes="0"/>
+              <EmptySpace min="-2" pref="88" max="-2" attributes="0"/>
           </Group>
       </Group>
     </DimensionLayout>
